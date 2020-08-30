@@ -1,7 +1,8 @@
-# Itolab CPP Lesson
+# Contents
 * Windows 10
   * [Installing Compiler and CMake]
   * [Install and configure VSCode with CMake]
+___
 * Mac
   * [Required Dependencies]
 
