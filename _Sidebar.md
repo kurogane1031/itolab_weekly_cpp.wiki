@@ -8,4 +8,4 @@ ___
 
 [Installing Compiler and CMake]: https://github.com/kurogane1031/itolab_weekly_cpp/wiki/(Windows)-Installing-CPP--Compiler-and-CMake
 [Install and configure VSCode with CMake]: https://github.com/kurogane1031/itolab_weekly_cpp/wiki/(Windows)-Install-and-Configure-VSCode-with-CMake
-[Required Dependencies]: https://github.com/kurogane1031/itolab_weekly_cpp/wiki/(Windows)-Install-and-Configure-VSCode-with-CMake
+[Required Dependencies]: https://github.com/kurogane1031/itolab_weekly_cpp/wiki/(Mac)-Dependencies
