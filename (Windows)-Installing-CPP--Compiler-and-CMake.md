@@ -5,7 +5,7 @@
 ## (Windows) Installing CMake
 1. Download [CMake](https://cmake.org/download/).
 2. Run the installer. When asked `Install Options`, choose `Do not add CMake to system PATH`. This is to avoid any conflict, if for some reason, there is already exist CMake folder in you Windows `Path`.
-   ![CMAKE Options](.image/CMake_Install_Options.png)
+   ![CMAKE Options](./image/CMake_Install_Options.png)
 3. Proceed with the installation
 
 ## (Windows) Installing MinGW32
