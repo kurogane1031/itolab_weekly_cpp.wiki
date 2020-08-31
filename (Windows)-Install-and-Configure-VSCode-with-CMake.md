@@ -13,7 +13,10 @@ We need to install 3 extensions: C/C++, CMake, CMake Tools.
 1. Open VSCode. 
 2. On the left sidebar, click on `Extensions` Icon (keybinding: `Ctrl`+`Shift`+`x`).
 3. Search for `C/C++` extension by Microsoft. Click on `Install`.
+   ![Extension C/C++](./image/Extension_C_C++-.png)
 4. Repeat the same for `CMake` and `CMake Tools`.
+   ![Extension CMake](./image/Extension_CMake.png)
+   ![Extension CMake Tools](./image/Extension_CMake_Tools.png)
 5. For completion purpose, close and reopen VSCode.
 
 ## Configuring CMake's User settings
