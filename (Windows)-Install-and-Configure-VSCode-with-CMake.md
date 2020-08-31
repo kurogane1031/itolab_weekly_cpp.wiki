@@ -5,6 +5,7 @@
    * `Add "Open with Code" action to Windows Explorer directory context Menu`
    * `Register Code as an editor for supported file types`
    * `Add to PATH (requires shell restart)`
+   ![Select Additional Tasks](./image/vscode_setup.png)
 3. Select `Next` to complete installation.
 
 ## Install Extensions
