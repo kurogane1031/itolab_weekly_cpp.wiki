@@ -13,7 +13,7 @@ We need to install 3 extensions: C/C++, CMake, CMake Tools.
 1. Open VSCode. 
 2. On the left sidebar, click on `Extensions` Icon (keybinding: `Ctrl`+`Shift`+`x`).
 3. Search for `C/C++` extension by Microsoft. Click on `Install`.
-   ![Extension C/C++](./image/Extension_C_C++-.png)
+   ![Extension C/C++](./image/Extension_C_C++.png)
 4. Repeat the same for `CMake` and `CMake Tools`.
    ![Extension CMake](./image/Extension_CMake.png)
    ![Extension CMake Tools](./image/Extension_CMake_Tools.png)
@@ -23,6 +23,7 @@ We need to install 3 extensions: C/C++, CMake, CMake Tools.
 1. Open VSCode
 2. Go to `File`, `Preferences` and `Settings` (keybinding: `Ctrl`+`,`).
 3. In `Settings` tab, under `User`, select `Extensions` and `CMake configuration`.
+   ![Settings Tab](./image/Settings.png)
 4. On the `Cmake Path`, type the location of `cmake.exe`. By default is `C:\Program Files\CMake\bin\cmake.exe`.
 5. Next under `CMake Tools configuration`, find `Cmake: Cmake Path` and again, make sure the location of `cmake.exe`. It should be similar to the one in `CMake configuration`.
 6. Just to make sure thing is okay, open `settings.json`. You can do this by `Ctrl`+`Shift`+`P` and search `Preference: Open Settings (JSON).
@@ -49,6 +50,7 @@ If one of them is missing, you can just copy and paste them.
    # SET(CMAKE_CXX_COMPILER "/usr/bin/clang++-10")
    # SET(CMAKE_CXX_FLAGS "-g -Wall -Wno-conversion -Wextra -Wpedantic -ftime-trace")
    ```
+   ![CMakeLists.txt](./image/CMakeLists.txt.png)
 4. If the OUTPUT console is as follows, it means you're successful.
 ```
 [main] Configuring folder: week02 
